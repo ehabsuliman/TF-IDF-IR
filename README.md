@@ -53,7 +53,7 @@ TF-IDF-Project/
 **Heatmap of Cosine Similarities (Documents + Query)**  
 Shows semantic relationships between all 15 documents and the query.
 
-![Heatmap Example](images/heatmap.png)
+![Heatmap Example]([images/heatmap.png](https://github.com/ehabsuliman/TF-IDF-IR/blob/main/images/Screenshot%202025-11-10%20at%2019.19.39.png))
 
 ---
 
